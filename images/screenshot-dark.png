@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<!-- saved from url=(0048)https://leeyguk-sys.github.io/portfolio/#contact -->
+<html lang="ko" data-theme="dark"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="신소재공학을 전공하고 실험 데이터를 코드로 분석하는 이윤국의 포트폴리오">
+  <title>이윤국 포트폴리오</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com/">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link rel="stylesheet" href="./screenshot-dark_files/css2">
+  <link rel="stylesheet" href="./screenshot-dark_files/style.css">
+
+  <!-- defer: HTML을 다 읽은 뒤에 실행되므로 querySelector가 요소를 찾을 수 있다 -->
+  <script src="./screenshot-dark_files/main.js.다운로드" defer=""></script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav" aria-label="주 메뉴">
+      <a class="logo" href="https://leeyguk-sys.github.io/portfolio/#hero">이윤국</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="https://leeyguk-sys.github.io/portfolio/#about">소개</a></li>
+        <li><a href="https://leeyguk-sys.github.io/portfolio/#skills">기술</a></li>
+        <li><a href="https://leeyguk-sys.github.io/portfolio/#projects">프로젝트</a></li>
+        <li><a href="https://leeyguk-sys.github.io/portfolio/#contact">연락하기</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button">라이트 모드</button>
+      <button class="hamburger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-text">
+        <h1>안녕하세요,<br>이윤국입니다.</h1>
+        <p class="hero-typing">신소재를 공부하며 실험 데이터를 코드로 분석합니다.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://leeyguk-sys.github.io/portfolio/#projects">프로젝트 보기</a>
+          <a class="button" href="https://leeyguk-sys.github.io/portfolio/#contact">연락하기</a>
+        </div>
+      </div>
+
+      <figure class="pattern">
+        <svg class="pattern-svg" viewBox="0 0 640 310" role="img" aria-label="30도, 35도, 50도, 60도, 74도 부근에 피크가 있는 회절 그래프">
+          <path class="pattern-line" d="M0.0 255.6 L2.7 255.6 L5.3 255.7 L8.0 255.7 L10.7 255.8 L13.3 255.8 L16.0 255.8 L18.7 255.9 L21.3 255.9 L24.0 256.0 L26.7 256.0 L29.3 256.0 L32.0 256.0 L34.7 256.1 L37.3 256.1 L40.0 256.1 L42.7 256.1 L45.3 256.1 L48.0 256.1 L50.7 256.0 L53.3 256.0 L56.0 256.0 L58.7 255.9 L61.3 255.8 L64.0 255.7 L66.7 255.6 L69.3 255.4 L72.0 255.2 L74.7 254.9 L77.3 254.5 L80.0 254.0 L82.7 253.4 L85.3 252.4 L88.0 251.1 L90.7 249.1 L93.3 245.9 L96.0 240.6 L98.7 230.7 L101.3 209.9 L104.0 161.1 L106.5 76.5 L106.7 69.8 L107.7 52.6 L109.0 76.5 L109.3 87.7 L112.0 174.6 L114.7 215.6 L117.3 233.3 L120.0 242.0 L122.7 246.8 L125.3 249.6 L128.0 251.4 L130.7 252.6 L133.3 253.4 L136.0 253.8 L138.7 254.0 L141.3 254.0 L144.0 253.5 L146.7 252.5 L149.3 250.4 L152.0 245.8 L154.7 234.9 L157.3 211.6 L157.7 208.6 L158.9 202.2 L160.0 206.9 L160.2 208.7 L162.7 231.7 L165.3 245.0 L168.0 250.7 L170.7 253.5 L173.3 255.0 L176.0 255.9 L178.7 256.5 L181.3 257.0 L184.0 257.3 L186.7 257.6 L189.3 257.7 L192.0 257.9 L194.7 258.0 L197.3 258.2 L200.0 258.3 L202.7 258.3 L205.3 258.4 L208.0 258.5 L210.7 258.6 L213.3 258.6 L216.0 258.7 L218.7 258.7 L221.3 258.8 L224.0 258.8 L226.7 258.8 L229.3 258.9 L232.0 258.9 L234.7 258.9 L237.3 259.0 L240.0 259.0 L242.7 259.0 L245.3 259.0 L248.0 259.0 L250.7 259.0 L253.3 259.0 L256.0 259.1 L258.7 259.1 L261.3 259.0 L264.0 259.0 L266.7 259.0 L269.3 259.0 L272.0 259.0 L274.7 258.9 L277.3 258.8 L280.0 258.8 L282.7 258.7 L285.3 258.5 L288.0 258.4 L290.7 258.2 L293.3 257.9 L296.0 257.5 L298.7 257.0 L301.3 256.3 L304.0 255.2 L306.7 253.6 L309.3 250.9 L312.0 246.2 L314.7 236.8 L317.3 215.5 L320.0 167.0 L320.9 147.7 L322.1 132.9 L322.7 135.7 L323.4 147.7 L325.3 190.4 L328.0 226.3 L330.7 241.5 L333.3 248.6 L336.0 252.3 L338.7 254.5 L341.3 255.9 L344.0 256.8 L346.7 257.5 L349.3 258.0 L352.0 258.3 L354.7 258.6 L357.3 258.8 L360.0 259.0 L362.7 259.1 L365.3 259.2 L368.0 259.3 L370.7 259.3 L373.3 259.4 L376.0 259.4 L378.7 259.4 L381.3 259.4 L384.0 259.4 L386.7 259.3 L389.3 259.2 L392.0 259.1 L394.7 258.9 L397.3 258.7 L400.0 258.3 L402.7 257.9 L405.3 257.2 L408.0 256.1 L410.7 254.3 L413.3 251.1 L416.0 244.7 L418.7 230.2 L421.3 197.3 L422.2 184.3 L423.5 174.2 L424.0 176.1 L424.7 184.3 L426.7 213.1 L429.3 237.4 L432.0 247.6 L434.7 252.3 L437.3 254.7 L440.0 255.9 L442.7 256.4 L445.3 256.1 L448.0 254.7 L450.7 250.6 L453.1 243.2 L453.3 242.7 L454.4 241.2 L455.7 243.4 L456.0 244.5 L458.7 252.4 L461.3 256.3 L464.0 258.0 L466.7 258.8 L469.3 259.3 L472.0 259.7 L474.7 259.9 L477.3 260.1 L480.0 260.2 L482.7 260.3 L485.3 260.4 L488.0 260.4 L490.7 260.5 L493.3 260.5 L496.0 260.6 L498.7 260.6 L501.3 260.7 L504.0 260.7 L506.7 260.7 L509.3 260.7 L512.0 260.8 L514.7 260.8 L517.3 260.8 L520.0 260.8 L522.7 260.8 L525.3 260.8 L528.0 260.8 L530.7 260.8 L533.3 260.8 L536.0 260.8 L538.7 260.8 L541.3 260.8 L544.0 260.8 L546.7 260.7 L549.3 260.7 L552.0 260.6 L554.7 260.4 L557.3 260.2 L560.0 259.9 L562.7 259.3 L565.3 258.2 L568.0 255.7 L570.7 249.9 L572.6 243.1 L573.3 241.1 L573.9 240.7 L575.1 243.1 L576.0 246.2 L578.7 254.0 L581.3 257.5 L584.0 259.0 L586.7 259.8 L589.3 260.2 L592.0 260.5 L594.7 260.7 L597.3 260.8 L600.0 260.9 L602.7 261.0 L605.3 261.0 L608.0 261.1 L610.7 261.1 L613.3 261.2 L616.0 261.2 L618.7 261.2 L621.3 261.2 L624.0 261.2 L626.7 261.3 L629.3 261.3 L632.0 261.3 L634.7 261.3 L637.3 261.3 L640.0 261.3"></path>
+          <path class="pattern-axis" d="M0 270H640"></path>
+          <text class="pattern-peak" x="108" y="41">(111)</text>
+          <text class="pattern-peak" x="159" y="190">(200)</text>
+          <text class="pattern-peak" x="322" y="121">(220)</text>
+          <text class="pattern-peak" x="423" y="162">(311)</text>
+          <text class="pattern-peak" x="574" y="229">(400)</text>
+          <text class="pattern-tick" x="107" y="296">30°</text>
+          <text class="pattern-tick" x="213" y="296">40°</text>
+          <text class="pattern-tick" x="320" y="296">50°</text>
+          <text class="pattern-tick" x="427" y="296">60°</text>
+          <text class="pattern-tick" x="533" y="296">70°</text>
+        </svg>
+        <figcaption>수전해 전해질로 쓰이는 YSZ의 X선 회절 패턴 모식도</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" id="about">
+      <h2>소개</h2>
+      <div class="about-layout reveal visible" data-reveal="">
+        <!-- TODO: images/에 내 사진을 넣고 src를 images/profile.jpg로 바꾸기 -->
+        <img class="profile" src="./screenshot-dark_files/profile.svg" alt="이윤국 프로필 사진" width="320" height="320">
+        <div class="about-text">
+          <p>충남대학교 신소재공학과 졸업 예정입니다. 2026년 1월부터 6월까지 한국에너지기술연구원 고온수전해연구실에서 인턴으로 일했습니다.</p>
+          <p>XRD 피크 분석 방법을 바꾸기 위해 파이썬을 독학해 자동 검출 프로그램을 만들었고, 분석 시간을 단축했습니다. 이 경험을 계기로 데이터 분석에 관심을 갖게 되었습니다.</p>
+          <p>지금은 코디세이에서 웹 개발의 기초를 배우고 있습니다. 2025년 대학 사진 동아리 임원으로도 활동했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2>기술</h2>
+      <div class="skills-layout reveal visible" data-reveal="">
+        <article class="skill-group">
+          <h3>데이터 분석</h3>
+          <ul>
+            <li>Python</li>
+            <li>SciPy</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>재료 실험</h3>
+          <ul>
+            <li>XRD 피크 분석</li>
+            <li>하프셀 전기화학 측정</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>개발 도구</h3>
+          <ul>
+            <li>Git, GitHub</li>
+            <li>VS Code</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>배우는 중</h3>
+          <ul>
+            <li>HTML, CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2>프로젝트</h2>
+      <p class="section-lead">GitHub에 올린 저장소를 최근에 수정한 순서로 보여줍니다.</p>
+      <!-- 아래 두 영역의 내용은 js/main.js의 renderProjects()가 채운다 -->
+      <div class="filters" role="group" aria-label="언어별 필터">
+    <button class="filter-button active" type="button" data-language="전체" aria-pressed="true">전체</button>
+  
+    <button class="filter-button " type="button" data-language="JavaScript" aria-pressed="false">JavaScript</button>
+  
+    <button class="filter-button " type="button" data-language="Dockerfile" aria-pressed="false">Dockerfile</button>
+  </div>
+      <div class="projects-content" aria-live="polite"><div class="project-grid">
+  <article class="project-card">
+    <h3><a href="https://github.com/leeyguk-sys/portfolio" target="_blank" rel="noopener">portfolio</a></h3>
+    <p>설명이 없는 저장소입니다.</p>
+    <div class="project-meta">
+      <span>JavaScript</span>
+      <span>별 0개</span>
+      <span>2026. 12. 26.</span>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <h3><a href="https://github.com/leeyguk-sys/portpolio" target="_blank" rel="noopener">portpolio</a></h3>
+    <p>설명이 없는 저장소입니다.</p>
+    <div class="project-meta">
+      <span>언어 정보 없음</span>
+      <span>별 0개</span>
+      <span>2026. 12. 24.</span>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <h3><a href="https://github.com/leeyguk-sys/quiz-game" target="_blank" rel="noopener">quiz-game</a></h3>
+    <p>설명이 없는 저장소입니다.</p>
+    <div class="project-meta">
+      <span>언어 정보 없음</span>
+      <span>별 0개</span>
+      <span>2026. 11. 23.</span>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <h3><a href="https://github.com/leeyguk-sys/mini-npu-simulator" target="_blank" rel="noopener">mini-npu-simulator</a></h3>
+    <p>설명이 없는 저장소입니다.</p>
+    <div class="project-meta">
+      <span>언어 정보 없음</span>
+      <span>별 0개</span>
+      <span>2026. 11. 20.</span>
+    </div>
+  </article>
+
+  <article class="project-card">
+    <h3><a href="https://github.com/leeyguk-sys/codyssey-workstation" target="_blank" rel="noopener">codyssey-workstation</a></h3>
+    <p>설명이 없는 저장소입니다.</p>
+    <div class="project-meta">
+      <span>Dockerfile</span>
+      <span>별 0개</span>
+      <span>2026. 11. 19.</span>
+    </div>
+  </article>
+</div></div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>연락하기</h2>
+      <!-- novalidate: 브라우저 기본 말풍선 대신 직접 만든 에러 메시지를 쓴다 -->
+      <form class="contact-form reveal visible" novalidate="" data-reveal="">
+        <div class="field">
+          <label for="name">이름</label>
+          <input type="text" id="name" name="name" autocomplete="name" aria-describedby="name-error" required="">
+          <p class="field-error" id="name-error"></p>
+        </div>
+        <div class="field">
+          <label for="email">이메일</label>
+          <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error" required="">
+          <p class="field-error" id="email-error"></p>
+        </div>
+        <div class="field">
+          <label for="message">메시지</label>
+          <textarea id="message" name="message" rows="6" aria-describedby="message-error" required=""></textarea>
+          <p class="field-error" id="message-error"></p>
+        </div>
+        <button class="button button-primary" type="submit">보내기</button>
+        <p class="form-success" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 이윤국</p>
+    <ul>
+      <!-- TODO: 두 주소의 아이디를 내 것으로 바꾸기 (LinkedIn이 없으면 그 줄은 다른 링크로 교체) -->
+      <li><a href="https://github.com/leeyguk-sys" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/%EA%B5%AD-%EC%9C%A4-11745b382" target="_blank" rel="noopener">LinkedIn</a></li>    </ul>
+  </footer>
+
+  <button class="scroll-top" type="button" aria-label="맨 위로 이동">위로</button>
+
+
+</body></html>
