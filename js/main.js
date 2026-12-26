@@ -1,5 +1,5 @@
 // ========== 0. 설정값 ==========
-const GITHUB_USERNAME = 'leeyguk-sys'; // TODO: 내 GitHub 아이디로 바꾸기
+const GITHUB_USERNAME = 'leeyguk-sys';
 
 const NAV_CHANGE_Y = 60;       // 이만큼 스크롤하면 헤더 배경 변경 (px)
 const SCROLL_TOP_Y = 300;      // 이만큼 스크롤하면 '위로' 버튼 표시 (px)
@@ -7,6 +7,9 @@ const REVEAL_THRESHOLD = 0.2;  // 요소가 20% 보이면 애니메이션 시작
 const TYPING_SPEED = 60;       // 한 글자당 시간 (ms)
 
 // ========== 1. 상태: 화면은 항상 이 값을 보고 그린다 ==========
+// 한곳에 모은 이유: 화면이 이상할 때 이 객체만 보면 원인을 찾을 수 있고,
+// 같은 상태면 항상 같은 화면이 나와 결과를 예측하기 쉽다.
+// 다시 그리는 시점: 이벤트나 API 응답으로 상태를 바꾼 직후 render 함수를 부른다.
 const state = {
   theme: 'light',
   menuOpen: false,
@@ -15,6 +18,8 @@ const state = {
 };
 
 // ========== 2. DOM 선택 ==========
+// 이벤트는 HTML의 onclick 대신 아래에서 addEventListener로 연결한다.
+// HTML(구조)과 JS(동작)가 나뉘고, 한 요소에 이벤트를 여러 개 등록할 수 있다.
 const header = document.querySelector('.header');
 const navMenu = document.querySelector('.nav-menu');
 const navLinks = document.querySelectorAll('.nav-menu a');
@@ -33,6 +38,7 @@ const renderTheme = () => {
   themeToggle.textContent = state.theme === 'dark' ? '라이트 모드' : '다크 모드';
 };
 
+// 우선순위: 1. 사용자가 고른 값(localStorage) 2. 시스템 설정 3. 라이트
 const getInitialTheme = () => {
   const savedTheme = localStorage.getItem('theme');
   if (savedTheme) return savedTheme; // 직접 고른 값이 우선
@@ -164,6 +170,7 @@ const renderProjects = () => {
     return;
   }
 
+  // 순서: 1. filter로 고른 언어만 남김 2. 0개면 빈 상태 3. map으로 카드 HTML 생성
   const visibleRepos = repos.filter(({ language }) => filter === '전체' || language === filter);
 
   if (visibleRepos.length === 0) {
@@ -182,6 +189,7 @@ const getErrorDetail = (status) => {
 };
 
 const loadProjects = async () => {
+  // 1. 로딩 상태로 바꾸고 스피너를 그린다
   state.projects = { status: 'loading', repos: [], filter: '전체', errorDetail: '' };
   renderProjects();
 
@@ -193,6 +201,7 @@ const loadProjects = async () => {
       state.projects.status = 'error';
       state.projects.errorDetail = getErrorDetail(response.status);
     } else {
+      // 2. 성공: 데이터를 저장하고 상태를 success로 바꾼다
       state.projects.repos = await response.json();
       state.projects.status = 'success';
     }
@@ -203,6 +212,7 @@ const loadProjects = async () => {
     state.projects.errorDetail = '인터넷 연결을 확인하고 다시 시도하세요.';
   }
 
+  // 3. 성공이든 에러든 바뀐 상태로 화면을 다시 그린다
   renderProjects();
 };
 

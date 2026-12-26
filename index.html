@@ -15,6 +15,7 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <!-- header: 로고와 메뉴가 있는 페이지의 머리 부분 / nav: 섹션으로 이동하는 링크 묶음 -->
   <header class="header">
     <nav class="nav" aria-label="주 메뉴">
       <a class="logo" href="#hero">이윤국</a>
@@ -33,6 +34,7 @@
     </nav>
   </header>
 
+  <!-- main: 페이지의 핵심 내용. 한 번만 쓴다 / section: 제목이 있는 주제 단위 -->
   <main>
     <section class="hero" id="hero">
       <div class="hero-text">
@@ -66,7 +68,6 @@
     <section class="section" id="about">
       <h2>소개</h2>
       <div class="about-layout" data-reveal>
-        <!-- TODO: images/에 내 사진을 넣고 src를 images/profile.jpg로 바꾸기 -->
         <img class="profile" src="images/profile.svg" alt="이윤국 프로필 사진" width="320" height="320">
         <div class="about-text">
           <p>충남대학교 신소재공학과 졸업 예정입니다. 2026년 1월부터 6월까지 한국에너지기술연구원 고온수전해연구실에서 인턴으로 일했습니다.</p>
@@ -79,6 +80,7 @@
     <section class="section" id="skills">
       <h2>기술</h2>
       <div class="skills-layout" data-reveal>
+        <!-- article: 따로 떼어 놓아도 이해되는 단위 -->
         <article class="skill-group">
           <h3>데이터 분석</h3>
           <ul>
@@ -143,12 +145,13 @@
     </section>
   </main>
 
+  <!-- footer: 저작권과 소셜 링크 -->
   <footer class="footer">
     <p>&copy; 2026 이윤국</p>
     <ul>
-      <!-- TODO: 두 주소의 아이디를 내 것으로 바꾸기 (LinkedIn이 없으면 그 줄은 다른 링크로 교체) -->
       <li><a href="https://github.com/leeyguk-sys" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/%EA%B5%AD-%EC%9C%A4-11745b382" target="_blank" rel="noopener">LinkedIn</a></li>    </ul>
+      <li><a href="https://www.linkedin.com/in/%EA%B5%AD-%EC%9C%A4-11745b382" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
   </footer>
 
   <button class="scroll-top" type="button" aria-label="맨 위로 이동">위로</button>

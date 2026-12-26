@@ -1,5 +1,12 @@
+/*
+  모바일 퍼스트: 미디어 쿼리 밖의 규칙은 모든 화면에 적용되는 모바일 기준이다.
+  넓은 화면에 필요한 규칙만 768px, 1024px의 min-width 쿼리에서 더한다.
+  이렇게 하면 데스크톱 스타일을 모바일에서 다시 취소하는 코드가 줄어든다.
+*/
+
 /* ========== 1. 변수 ========== */
 :root {
+  /* 색상: 배경, 글자, 강조, 에러처럼 역할로 이름을 지어 테마가 바뀌어도 그대로 쓴다 */
   --color-bg: #edf2f1;
   --color-surface: #ffffff;
   --color-text: #16302f;
@@ -12,8 +19,10 @@
   --shadow-card: 0 2px 6px rgba(22, 48, 47, 0.14);
   --shadow-card-hover: 0 8px 20px rgba(22, 48, 47, 0.2);
 
+  /* 폰트 */
   --font-base: "IBM Plex Sans KR", "Malgun Gothic", sans-serif;
 
+  /* 간격 */
   --space-sm: 0.5rem;
   --space-md: 1rem;
   --space-lg: 2rem;
@@ -77,6 +86,7 @@ h3 { font-size: 1.1rem; }
 }
 .header.scrolled { background: var(--color-surface); box-shadow: var(--shadow-card); }
 
+/* Flexbox: 로고와 메뉴를 가로 한 방향으로만 배치하면 되기 때문 */
 .nav {
   display: flex;
   align-items: center;
@@ -185,6 +195,7 @@ h3 { font-size: 1.1rem; }
 .filter-button:hover { border-color: var(--color-accent); }
 .filter-button.active { border-color: var(--color-accent); background: var(--color-accent); color: var(--color-on-accent); }
 
+/* Grid: 카드를 행과 열로 함께 배치하고 폭에 따라 열 수를 바꾸기 때문 */
 .project-grid {
   display: grid;
   /* 카드 최소 폭 270px. 들어가는 만큼 열을 자동으로 늘린다 */
@@ -266,7 +277,7 @@ h3 { font-size: 1.1rem; }
 .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.5s, transform 0.5s; }
 .reveal.visible { opacity: 1; transform: none; }
 
-/* ========== 11. 태블릿 768px 이상 ========== */
+/* ========== 11. 태블릿 768px 이상: 메뉴를 펼치고 2열 배치로 확장 ========== */
 @media (min-width: 768px) {
   .hamburger { display: none; }
   .nav-menu {
@@ -283,7 +294,7 @@ h3 { font-size: 1.1rem; }
   .skills-layout { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ========== 12. 데스크톱 1024px 이상 ========== */
+/* ========== 12. 데스크톱 1024px 이상: Hero 2열, 기술 4열로 확장 ========== */
 @media (min-width: 1024px) {
   :root { --space-xl: 6rem; }
   .hero { grid-template-columns: 5fr 6fr; align-items: center; gap: 3.5rem; padding-top: var(--space-xl); }
